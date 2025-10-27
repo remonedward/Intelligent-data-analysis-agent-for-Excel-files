@@ -62,7 +62,7 @@
 
 ### 1. استنساخ المشروع
 ```bash
-git clone https://github.com/Remo_ox/xlsx-analysis-agent.git
+git clone https://github.com/Remo_ox/Intelligent-data-analysis-agent-for-Excel-files.git
 cd xlsx-analysis-agent
 
 2. إنشاء بيئة افتراضية
@@ -112,5 +112,6 @@ streamlit run app.py
 
 GitHub Profile 
 @Remo_ox
+
 
 ساعدني في بناء مشروع أفضل – تواصلك هو وقود التحسين!
